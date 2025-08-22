@@ -87,7 +87,7 @@ Add the following configuration:
       "command": "uvx",
       "args": [
         "--from",
-        "file:///absolute/path/to/engineering-improve-prompt-mcp-py",
+        "file://<YOUR_PROJECT_PATH>/engineering-improve-prompt-mcp-py",
         "mcp"
       ]
     }
@@ -95,11 +95,11 @@ Add the following configuration:
 }
 ```
 
-**Important**: Replace `/absolute/path/to/engineering-improve-prompt-mcp-py` with the actual absolute path to your project directory.
+**Important**: Replace `<YOUR_PROJECT_PATH>` with the actual absolute path to your project directory.
 
 For example:
-- **macOS**: `"file:///Users/yourusername/projects/engineering-improve-prompt-mcp-py"`
-- **Windows**: `"file:///C:/Users/yourusername/projects/engineering-improve-prompt-mcp-py"`
+- **macOS**: `"file:///Users/<YOUR_USERNAME>/projects/engineering-improve-prompt-mcp-py"`
+- **Windows**: `"file:///C:/Users/<YOUR_USERNAME>/projects/engineering-improve-prompt-mcp-py"`
 
 ### Alternative Configuration (Direct Python)
 
@@ -109,9 +109,9 @@ If the above doesn't work, you can use this alternative configuration:
 {
   "mcpServers": {
     "engineer-improve-prompt": {
-      "command": "/absolute/path/to/engineering-improve-prompt-mcp-py/.venv/bin/python",
+      "command": "<YOUR_PROJECT_PATH>/engineering-improve-prompt-mcp-py/.venv/bin/python",
       "args": [
-        "/absolute/path/to/engineering-improve-prompt-mcp-py/engineer-imporove-prompt.py"
+        "<YOUR_PROJECT_PATH>/engineering-improve-prompt-mcp-py/engineer-imporove-prompt.py"
       ]
     }
   }
